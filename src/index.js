@@ -63,7 +63,7 @@ const DASHBOARD_HTML = `<!DOCTYPE html>
     }
 
     /* ── Form controls ──────────────────────────────── */
-    input[type="password"],
+    input[type="text"],
     input[type="date"],
     select {
       width: 100%;
@@ -72,7 +72,8 @@ const DASHBOARD_HTML = `<!DOCTYPE html>
       border-radius: 10px;
       color: var(--text);
       font-size: 16px;
-      padding: 13px 14px;
+      padding: 16px 14px;
+      min-height: 48px;
       margin-bottom: 12px;
       outline: none;
       -webkit-appearance: none;
