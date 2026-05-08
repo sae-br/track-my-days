@@ -1,0 +1,12 @@
+# Wrangler cache
+.wrangler/
+
+# Node
+node_modules/
+
+# Generated one-time files
+import.sql
+migrate-source.sql
+
+# Personal data — CSV export and planning screenshots
+docs/planning/

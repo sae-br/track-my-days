@@ -1,0 +1,8 @@
+name = "track-my-days"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "track-my-days"
+database_id = "6d7d8634-fbd9-4404-9caf-3c6983733520"
