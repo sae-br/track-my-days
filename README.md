@@ -2,7 +2,7 @@
 
 A personal travel day tracker for monitoring time spent in Canada vs the USA, built to stay under the 180-day US limit in any rolling 365-day period.
 
-Replaces a $6.20/month phone app with a self-hosted solution that costs $0 to run.
+Replaces a $6/month phone app with a self-hosted solution that costs $0 to run.
 
 ## How it works
 
